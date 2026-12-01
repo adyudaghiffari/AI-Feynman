@@ -1,0 +1,6 @@
+Upstream repository: https://github.com/dcshapiro/AI-Feynman
+User fork remote in supplied ZIP: https://github.com/adyudaghiffari/AI-Feynman
+Source commit in supplied ZIP: f73fa89b9aabf0359208c948367a9f445248f5ef
+Commit date recorded in source repository: 2020-10-12
+Only the Code/ source files are bundled here (no .git history or example datasets).
+The upstream MIT LICENSE is included in this directory.

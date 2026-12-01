@@ -1,8 +1,12 @@
-python >= 3.6
-torch >= 1.4.0
-matplotlib
-sympy = 1.4
-pandas
-scipy
-sortedcontainers
-gfortran
+# Install PyTorch CPU separately using the official CPU wheel index.
+numpy>=1.26,<3
+pandas>=2.0,<3
+scipy>=1.11,<2
+matplotlib>=3.8,<4
+sympy>=1.12,<2
+sortedcontainers>=2.4,<3
+scikit-learn>=1.4,<2
+
+# Jupyter notebook support
+jupyterlab>=4,<5
+ipykernel>=6,<7
